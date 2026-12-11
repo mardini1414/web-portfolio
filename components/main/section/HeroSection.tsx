@@ -42,7 +42,7 @@ function HeroSection(): React.ReactNode {
           className="relative h-max w-[90%] bg-blue-500 lg:w-[340px] xl:w-[420px] 2xl:w-[520px]"
         >
           <div className="absolute w-full h-full border-2 border-black -translate-y-6 -translate-x-6"></div>
-          <Image className="relative z-10" src={MardiniImage} alt="mardini" />
+          <Image className="relative z-10" src={MardiniImage} alt="mardini" loading='eager'/>
         </motion.div>
       </div>
     </section>
